@@ -1,6 +1,6 @@
-# Okul Plus
+# Okul Mod
 
-**Okul Plus**, öğrencilerin okul hayatında ihtiyaç duyduğu ödev, duyuru, sınav,
+**Okul Mod**, öğrencilerin okul hayatında ihtiyaç duyduğu ödev, duyuru, sınav,
 ders programı ve iletişim özelliklerini tek bir yerde toplamayı amaçlayan
 bağımsız bir öğrenci projesidir.
 
@@ -10,17 +10,17 @@ tarafından geliştirilmiştir.
 
 ## Uygulamayı aç
 
-### [Okul Plus Web Uygulaması](https://okulumuz-os.gamerkunefe14.workers.dev)
+### [Okul Mod Web Uygulaması](https://okulumuz-os.gamerkunefe14.workers.dev)
 
 > [!WARNING]
-> **Okul Plus şu anda deneme ve geliştirme aşamasındadır.**
+> **Okul Mod şu anda deneme ve geliştirme aşamasındadır.**
 >
 > Uygulama gerçek kullanıma tamamen hazır değildir. Bazı özellikler eksik
 > olabilir veya beklenmedik şekilde çalışabilir. KVKK ve okul/idare
 > değerlendirmesi tamamlanmadan gerçek öğrenci, veli veya personel bilgileri
 > girilmemelidir.
 
-## Okul Plus ne sunuyor?
+## Okul Mod ne sunuyor?
 
 ### Öğrenciler için
 
@@ -82,18 +82,18 @@ hedeflenerek paylaşılabilir.
 
 ### Forum ve mesajlaşma
 
-Okul Plus içerisinde sınıf forumu, yorumlar, sınıf mesajlaşması, okul yönetimi
+Okul Mod içerisinde sınıf forumu, yorumlar, sınıf mesajlaşması, okul yönetimi
 mesajları ve sistem bildirimleri bulunur.
 
 ### Kişiselleştirme
 
-Kullanıcılar uygulama temasını değiştirebilir. Okul Plus’ın uzay teması,
+Kullanıcılar uygulama temasını değiştirebilir. Okul Mod’un uzay teması,
 kayıtlı tercihi bulunmayan kullanıcılar için varsayılan görünüm olarak
 sunulur.
 
 ### Android desteği
 
-Okul Plus’ın Android test sürümü web uygulamasını mobil uygulama içerisinde
+Okul Mod’un Android test sürümü web uygulamasını mobil uygulama içerisinde
 açar. Bağlantı kontrolü, çevrimdışı uyarısı ve desteklenen mesajlar için
 arka plan bildirimleri içerir.
 
@@ -118,7 +118,7 @@ erişir.
 
 ## Güvenlik yaklaşımı
 
-Okul Plus geliştirilirken:
+Okul Mod geliştirilirken:
 
 - Kullanıcı rollerinin birbirinden ayrılması,
 - Yetkisiz işlemlerin engellenmesi,
@@ -134,7 +134,7 @@ tek başına gerçek kullanım veya KVKK uyumluluğu anlamına gelmez.
 
 ## Bağımsız proje açıklaması
 
-Okul Plus:
+Okul Mod:
 
 - Bağımsız olarak geliştirilen bir öğrenci projesidir.
 - Herhangi bir okulun resmî uygulaması değildir.
@@ -144,7 +144,7 @@ Okul Plus:
 
 ## Projenin durumu
 
-Okul Plus aktif olarak geliştirilmektedir. Yeni özellikler eklenebilir, mevcut
+Okul Mod aktif olarak geliştirilmektedir. Yeni özellikler eklenebilir, mevcut
 özellikler değiştirilebilir ve deneme sürecinde bazı hatalar ortaya çıkabilir.
 
 Hata bildirirken parola, öğrenci bilgisi, kayıt kodu veya başka bir kişisel
@@ -152,10 +152,10 @@ bilgi paylaşılmamalıdır.
 
 ## Lisans
 
-Copyright © 2026 gamerkunefe14-droid ve Okul Plus proje yazarları.  
+Copyright © 2026 gamerkunefe14-droid ve Okul Mod proje yazarları.  
 **Tüm hakları saklıdır.**
 
-Okul Plus özel mülkiyet yazılımıdır. Kaynak kodun GitHub üzerinde herkese açık
+Okul Mod özel mülkiyet yazılımıdır. Kaynak kodun GitHub üzerinde herkese açık
 olarak görülebilmesi; kullanma, kopyalama, değiştirme, yayımlama, dağıtma,
 barındırma veya başka bir projeye aktarma izni vermez.
 
@@ -167,4 +167,4 @@ bakın.
 
 ---
 
-**Okul Plus — Öğrenciler tarafından, okul hayatını kolaylaştırmak için.**
+**Okul Mod — Öğrenciler tarafından, okul hayatını kolaylaştırmak için.**
